@@ -4,7 +4,7 @@
 
 ## 👩‍💻 About
 
-I build **WordPress websites, custom themes and plugins**, and **React / Next.js interfaces**. I am the Co-Founder & CTO of **Tekrawab**, a web agency for service businesses, and I lead the technical development and deployment of **ToolFreeKit**, a free set of browser-based tools.
+I build **WordPress** websites, custom themes and plugins, **React / Next.js** interfaces, and **Flutter** mobile apps. I am the **Co-Founder & CTO** of **Tekrawab**, a web agency for service businesses, and I lead the technical development and deployment of **ToolFreeKit**, a free set of browser-based tools.
 
 | Detail | Info |
 |---|---|
